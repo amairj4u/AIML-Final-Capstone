@@ -240,3 +240,6 @@ jupyter notebook notebooks/2_modeling_and_evaluation.ipynb
 
 Run Notebook 1 first, because it creates the processed data file that Notebook 2
 reads.
+
+Link to the [notebook1](https://github.com/amairj4u/AIML-Final-Capstone/blob/main/workers-comp-claims-triage/notebooks/1_eda_and_data_cleaning.ipynb)
+Link to the [notebook2](https://github.com/amairj4u/AIML-Final-Capstone/blob/main/workers-comp-claims-triage/notebooks/2_modeling_and_evaluation.ipynb)
