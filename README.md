@@ -205,22 +205,18 @@ workers-comp-claims-triage/
 ├── README.md
 ├── data/
 │   └── train.csv
-├── notebooks/
-│   ├── 1_eda_and_data_cleaning.ipynb
-│   └── 2_modeling_and_evaluation.ipynb
+├── workers_comp_claims_triage.ipynb
 └── presentation/
     └── Workers_Comp_Claims_Triage.pptx
 ```
 
-## Notebooks and presentation
+## Notebook and presentation
 
-- [Notebook 1: EDA and data cleaning](notebooks/1_eda_and_data_cleaning.ipynb) -
-  loads the data, cleans it, analyzes outliers, builds the features and the high
-  risk label, and explores the data with visualizations. It saves a processed data
-  file (`data/claims_processed.csv`) that the second notebook uses.
-- [Notebook 2: Modeling and evaluation](notebooks/2_modeling_and_evaluation.ipynb) -
-  trains and tunes the six models with cross validation and grid search, compares
-  them, tunes the decision threshold, and interprets the best one.
+- [workers_comp_claims_triage.ipynb](workers_comp_claims_triage.ipynb) - the full
+  analysis in one notebook: it loads the data, cleans it, analyzes outliers, builds
+  the features and the high risk label, explores the data with visualizations, then
+  trains and tunes the six models with cross validation and grid search, tunes the
+  decision threshold, and interprets the best model.
 - [Presentation](presentation/Workers_Comp_Claims_Triage.pptx) - a short,
   non technical slide deck that summarizes the problem, findings, and
   recommendations.
@@ -231,15 +227,11 @@ workers-comp-claims-triage/
    scikit-learn, and jupyter.
 2. Make sure `data/train.csv` is present (it is included; the download link above
    provides a fresh copy if needed).
-3. Run the notebooks in order:
+3. Open the notebook from the project root and run all cells:
 
 ```
-jupyter notebook notebooks/1_eda_and_data_cleaning.ipynb
-jupyter notebook notebooks/2_modeling_and_evaluation.ipynb
+jupyter notebook workers_comp_claims_triage.ipynb
 ```
 
-Run Notebook 1 first, because it creates the processed data file that Notebook 2
-reads.
-
-Link to the [notebook1](https://github.com/amairj4u/AIML-Final-Capstone/blob/main/workers-comp-claims-triage/notebooks/1_eda_and_data_cleaning.ipynb)
-Link to the [notebook2](https://github.com/amairj4u/AIML-Final-Capstone/blob/main/workers-comp-claims-triage/notebooks/2_modeling_and_evaluation.ipynb)
+The notebook loads the data from `./data/train.csv`, so run it from the project
+root folder (the folder that contains the `data` folder).
