@@ -235,3 +235,5 @@ jupyter notebook workers_comp_claims_triage.ipynb
 
 The notebook loads the data from `./data/train.csv`, so run it from the project
 root folder (the folder that contains the `data` folder).
+
+Link to the [notebook](https://github.com/amairj4u/AIML-Final-Capstone/blob/main/workers-comp-claims-triage/workers_comp_claims_triage.ipynb)
